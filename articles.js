@@ -2,10 +2,37 @@
 // Diese Datei wird bei jeder Aktualisierung automatisch um neue Funde, Zusammenfassungen und Videos erweitert.
 
 window.INTEL_HUB_DATA = {
-  "lastUpdated": "2026-11-30T09:54:46.097178",
+  "lastUpdated": "2026-11-30T09:54:51.458835",
   "version": "1.1.0",
   "hubName": "Personal Intel & Apologetics Hub",
   "articles": [
+    {
+      "id": "photogrammetrie-lumagl-10-arxiv-3dgs-2026-11-30",
+      "category": "photogrammetrie",
+      "archived": false,
+      "title": "luma.gl v10.0.0 integriert Gaussian Splats fest in die Engine; neue arXiv-Papers zu Splat-to-Mesh & Geometrie",
+      "source": "Radiance Fields & arXiv (cs.CV)",
+      "author": "Michael Rubloff / vis.gl / arXiv-Forschungsteams",
+      "date": "30. Nov 2026",
+      "badge": "WebGPU-Engine & arXiv-Update",
+      "badgeColor": "cyan",
+      "readTime": "4 Min. Lesezeit",
+      "summary": "Am 29. November 2026 veröffentlichte vis.gl luma.gl v10.0.0 (MIT) und überführte das experimentelle Gaussian-Splatting-Modul fest nach @luma.gl/engine/splats inklusive deck.gl-Host-Pass-Komposition und SPZ/PLY-Arrow-Import. Am 30. November erschienen zudem neue arXiv-Arbeiten zu geometrietreuem Feed-Forward-3DGS, SSF-GS, GTR-Mesh (Splat-/Multiview-to-Mesh) und TESLA (4DGS).",
+      "citizenTimeline": "luma.gl v10.0.0 ab sofort per npm (MIT) für WebGPU/WebGL-Anwendungen verfügbar; neue arXiv-Methoden vom 30. Nov.",
+      "content": "<h4 class=\"font-bold text-white text-base mb-2\">1. luma.gl v10.0.0: Gaussian Splats im Kern der WebGPU-Engine</h4>\n<div class=\"space-y-2 text-xs mb-3\">\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-cyan-400\">Integration &amp; deck.gl-Komposition (29. Nov.):</strong> <em>vis.gl</em> hat <strong>luma.gl v10.0.0</strong> (MIT-Lizenz, npm) freigegeben und das frühere Beta-Modul <code>@luma.gl/splats</code> nach <code>@luma.gl/engine/splats</code> integriert. Der <code>GPUPagedSplatRenderer</code> trennt nun <code>prepare(commandEncoder)</code> und <code>draw(renderPass)</code>, sodass Hosts wie <em>deck.gl</em> Splats sauber über einen gemeinsamen Tiefentest hinter opake 3D-Geometrie mischen können.</div>\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-cyan-400\">Reverse-Z, 32-Bit-Sorting &amp; Formate:</strong> <code>SplatRenderer</code> ergänzt <code>depthConvention: 'reverse'</code> für Reverse-Z-Projektionen, während der Paged-Renderer auf 32-Bit-lineare Kameratiefe sortiert. Über <code>makeGPUSplatDataFromArrow</code> werden GraphDECO-PLY-Spalten sowie <strong>RAD</strong>-, Scaniverse-<strong>SPZ</strong>- und <strong>KSPLAT</strong>-Spherical-Harmonics direkt für die GPU normalisiert.</div>\n</div>\n<h4 class=\"font-bold text-white text-base mb-2\">2. Neue arXiv-Forschung (30. Nov.): Geometrie, Densifikation &amp; Meshing</h4>\n<div class=\"space-y-2 text-xs mb-3\">\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-cyan-400\">Geometrie &amp; Effizienz (arXiv:2611.35287 &amp; 35382):</strong> Ein neuer Edge-aware Normal-Consistency-Loss richtet Feed-Forward-Gaussian-Splats auch in unbegrenzten Außenszenen exakt an Oberflächen aus. <em>SSF-GS</em> ergänzt einen Plug-and-Play-Steady-State-Filter, der flüchtige Gradienten-Spikes abfängt und überflüssige Splats im Training einspart.</div>\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-cyan-400\">GTR-Mesh &amp; TESLA (arXiv:2611.37259 &amp; 37387):</strong> <em>GTR-Mesh</em> rekonstruiert aus Multiview-Bildern über Tetraeder-SDFs und einen differenzierbaren Triangle-Rasterizer direkt wasserdichte, texturierte Dreiecks-Meshes unbegrenzter Szenen ohne Selbstüberschneidungen; <em>TESLA</em> generiert native 4D-Gaussian-Splats per Feed-Forward-Modell aus zeitlich strukturierten Latents.</div>\n</div>",
+      "tags": [
+        "#GaussianSplatting",
+        "#lumaGL",
+        "#WebGPU",
+        "#SPZ",
+        "#SplatToMesh",
+        "#arXiv",
+        "#3DGS",
+        "#Photogrammetrie"
+      ],
+      "link": "https://radiancefields.com/luma-gl-10-folds-gaussian-splats-into-its-engine/",
+      "embedType": "none"
+    },
     {
       "id": "apologetik-lydia-mcgrew-ehrman-deduction-2026-11-29",
       "category": "apologetik",
