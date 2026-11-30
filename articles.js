@@ -2,10 +2,36 @@
 // Diese Datei wird bei jeder Aktualisierung automatisch um neue Funde, Zusammenfassungen und Videos erweitert.
 
 window.INTEL_HUB_DATA = {
-  "lastUpdated": "2026-11-30T09:54:51.458835",
+  "lastUpdated": "2026-11-30T09:54:55.118719",
   "version": "1.1.0",
   "hubName": "Personal Intel & Apologetics Hub",
   "articles": [
+    {
+      "id": "perowskit-co-sam-tfppo-2698-ipvf-staff-2026-11-30",
+      "category": "perowskit",
+      "archived": false,
+      "title": "Co-SAM mit Phosphinoxid hebt invertierte Perowskite auf 26,98 %; IPVF startet 20-Mio.-€-Tandem-Pilotlinie STaFF",
+      "source": "Perovskite-Info & TaiyangNews",
+      "author": "Perovskite-Info / IPVF / Voltec Solar",
+      "date": "30. Nov 2026",
+      "badge": "26,98 % Wirkungsgrad & EU-Pilotlinie",
+      "badgeColor": "amber",
+      "readTime": "4 Min. Lesezeit",
+      "summary": "Am 29.–30. November 2026 meldeten Perovskite-Info und TaiyangNews zwei zentrale Fortschritte: Eine Co-Assembled-Monolayer-Strategie mit dem Phosphinoxid-Additiv TFPPO hebt invertierte Perowskitzellen auf 26,98 % Wirkungsgrad (97 % Restleistung nach 1.856 h MPPT unverkapselt). Zudem eröffnete das französische IPVF in Palaiseau die 20-Mio.-€-Pilotlinie STaFF für 4-Terminal-Perowskit-Silizium-Tandemmodule.",
+      "citizenTimeline": "STaFF-Pilotlinie in Frankreich ab sofort im Vorserien-Betrieb (30×60-cm-Substrate als Brücke zu künftigen Dach-Tandemmodulen)",
+      "content": "<h4 class=\"font-bold text-white text-base mb-2\">1. Co-SAM mit TFPPO: 26,98 % Effizienz &amp; starke ISOS-Haltbarkeit (30. Nov.)</h4>\n<p class=\"text-slate-300 text-xs mb-3 leading-relaxed\">Bei invertierten Perowskit-Solarzellen begrenzen schwache Haftung und Aggregation von <em>Self-Assembled Monolayers (SAMs)</em> an der Nickeloxid-Lochtransportschicht (<code>NiOx</code>) oft Effizienz und Lebensdauer. Durch Beimischung von <strong>Tris(4-fluorphenyl)phosphinoxid (TFPPO)</strong> bildet sich ein <strong>Co-Assembled Monolayer (Co-SAM)</strong>: Die stark polare <code>P=O</code>-Gruppe unterdrückt Aggregation in Lösung und verankert den Film fest auf <code>NiOx</code>, während die 4-Fluorphenyl-Arme freie Hydroxylgruppen binden und das Perowskit-Kristallwachstum lenken.</p>\n<div class=\"space-y-2 text-xs mb-3\">\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-amber-400\">Messwerte &amp; Stabilität:</strong> Die Zellen erreichten <strong>26,98 %</strong> Spitzenwirkungsgrad (<strong>26,40 %</strong> stabilisiert) bei 1,54 eV Bandlücke sowie <strong>20,65 %</strong> bei einer für Tandems wichtigen 1,78-eV-Weitbandlücke. Eine unverkapselte Zelle behielt <strong>97 %</strong> ihrer Ausgangsleistung nach <strong>1.856 h MPPT</strong> (ISOS-L-1), und Co-SAM-Zellen hielten <strong>92,36 %</strong> nach <strong>2.408 h</strong> Dauerlagerung bei <strong>65 °C</strong> (ISOS-D-2).</div>\n</div>\n<h4 class=\"font-bold text-white text-base mb-2\">2. IPVF &amp; Voltec Solar: 20-Mio.-€-Pilotlinie STaFF in Frankreich eröffnet</h4>\n<div class=\"space-y-2 text-xs mb-3\">\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-amber-400\">Europäische Vorserien-Fertigung (29./30. Nov.):</strong> Das <em>Institut Photovoltaïque d'Île-de-France (IPVF)</em> hat in Palaiseau unter Schirmherrschaft der EU-Kommission die europaweit einzigartige Pilotlinie <strong>STaFF</strong> eingeweiht (Budget: <strong>20 Mio. €</strong>, davon 8,6 Mio. € Staatsbeihilfe über <em>France 2030</em> / ADEME DEMO-TASE). Die Anlage fertigt halbtransparente Perowskit-Module bis <strong>30 × 60 cm</strong>, die unabhängig auf französische Siliziummodule von <strong>Voltec Solar</strong> zu <strong>4-Terminal-Tandemmodulen (4T)</strong> gestapelt werden – ein entscheidender Schritt von der Laborzelle zu industriellen Kleinserien und Zertifizierungen.</div>\n</div>",
+      "tags": [
+        "#Perowskit",
+        "#Tandemzellen",
+        "#Haltbarkeit",
+        "#CoSAM",
+        "#IPVF",
+        "#VoltecSolar",
+        "#SolarTech"
+      ],
+      "link": "https://www.perovskite-info.com/co-assembled-monolayer-phosphine-oxide-lifts-inverted-perovskite-cells-2698",
+      "embedType": "none"
+    },
     {
       "id": "photogrammetrie-lumagl-10-arxiv-3dgs-2026-11-30",
       "category": "photogrammetrie",
