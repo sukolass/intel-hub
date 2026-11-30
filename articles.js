@@ -2,10 +2,37 @@
 // Diese Datei wird bei jeder Aktualisierung automatisch um neue Funde, Zusammenfassungen und Videos erweitert.
 
 window.INTEL_HUB_DATA = {
-  "lastUpdated": "2026-11-30T09:54:55.118719",
+  "lastUpdated": "2026-11-30T09:54:58.928803",
   "version": "1.1.0",
   "hubName": "Personal Intel & Apologetics Hub",
   "articles": [
+    {
+      "id": "israel-isf-gaza-pilot-egypt-balloons-iran-2026-11-30",
+      "category": "israel",
+      "archived": false,
+      "title": "Sicherheitskabinett billigt ISF-Pilotmission zur Hamas-Entwaffnung; Waffenballons aus Ägypten & Engpässe im Iran",
+      "source": "Times of Israel & Jerusalem Post",
+      "author": "IDF / Schin Bet / Times of Israel / JPost",
+      "date": "30. Nov 2026",
+      "badge": "Gaza-ISF, Grenze & Iran",
+      "badgeColor": "blue",
+      "readTime": "4 Min. Lesezeit",
+      "summary": "Am späten 29. November 2026 billigte Israels Sicherheitskabinett unter US-Druck den Pilot-Einsatz der multinationalen International Stabilization Force (ISF) ab Januar 2027 mit dem klaren Auftrag der Hamas-Entwaffnung. An der ägyptischen Grenze fing die IDF Schmuggel-Ballons mit über 100 kg Drogen und Kriegswaffen ab, während im Iran Strom-, Heizgas- und Brot-Engpässe eskalieren.",
+      "citizenTimeline": "ISF-Pilotkontingente ab Januar 2027 entlang der Waffenstillstandslinie; verschärfte Grenzsicherung im Süden und anhaltende Koalitionssondierungen",
+      "content": "<h4 class=\"font-bold text-white text-base mb-2\">1. Gaza: ISF-Pilotbeschluss, Deir al-Balah &amp; klare rote Linien</h4>\n<div class=\"space-y-2 text-xs mb-3\">\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-blue-400\">Sicherheitskabinett billigt ISF-Pilot (29./30. Nov.):</strong> Nach massivem Druck des Weißen Hauses und des <em>Board of Peace</em> (u. a. Hochkommissar Nickolay Mladenov) stimmte Israels Sicherheitskabinett einem ersten Pilot-Einsatz der multinationalen <strong>International Stabilization Force (ISF)</strong> samt Status-of-Forces-Abkommen (SOFA) zu. Ab Januar 2027 sollen Hunderte Soldaten – u. a. aus <strong>Marokko</strong> und <strong>Uganda</strong> – entlang der „Yellow Line“-Waffenstillstandsgrenze einrücken. Israel betonte als einziges Mandat die <strong>Entwaffnung der Hamas</strong>; ein umfassender Wiederaufbau Gazas bleibe bis zur vollständigen Demilitarisierung ausgeschlossen.</div>\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-blue-400\">Risse in Gaza &amp; Hamas-Reaktion:</strong> Laut <em>Times of Israel</em> trat in <strong>Deir al-Balah</strong> eine neue bewaffnete Anti-Hamas-Gruppe um Khaled Abu Misbah öffentlich gegen die Terrororganisation auf und warf ihr Hilfsgüter-Diebstahl sowie Übergriffe auf Zivilisten vor. Gleichzeitig beschimpfte Hamas-Funktionär Bassem Naim Ra’am-Chef Mansour Abbas nach dessen Einstufung der Hamas als Terrororganisation als „Verräter“.</div>\n</div>\n<h4 class=\"font-bold text-white text-base mb-2\">2. Ägypten-Grenze, Iran-Druck &amp; innere Sicherheit</h4>\n<div class=\"space-y-2 text-xs mb-3\">\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-blue-400\">Waffen- &amp; Drogenschmuggel per Ballon (29. Nov.):</strong> Über das Wochenende fing die IDF an der ägyptischen Grenze mehrere große Schmuggel-Ballons ab – eine Ladung enthielt über <strong>100 kg Drogen</strong> und <strong>15 Kalaschnikow-Sturmgewehre</strong>; ein weiterer Ballon driftete rund 100 km weit bis zum <strong>Toten Meer</strong> mit einem FN-MAG-Maschinengewehr, M-16s, Kalaschnikows und Pistolen an Bord.</div>\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-blue-400\">Iran &amp; Heimatfront (30. Nov.):</strong> Während Irans Parlamentspräsident Mohammad Bagher Ghalibaf am 30. Nov. verbal Kriegsbereitschaft gegen Israel und die USA verkündete, treffen vor Wintereinbruch und bei historischem Rial-Verfall landesweite <strong>Strom-, Heizgas- und Brot-Kürzungen</strong> die iranische Bevölkerung. Im Inland verhafteten Schin Bet und Polizei am 30. Nov. acht extremistische Aktivisten des WhatsApp-Kanals „Hilltop News“ wegen Gewaltaufrufen. Politisch brachen die Likud-Yashar-Gespräche zwischen Netanyahu und Eisenkot ab, während Gespräche mit Naftali Bennett (nach dessen VAE-Reise) weiterlaufen.</div>\n</div>",
+      "tags": [
+        "#Israel",
+        "#IDF",
+        "#Gaza",
+        "#ISF",
+        "#Hamas",
+        "#Ägypten",
+        "#Iran",
+        "#Sicherheit"
+      ],
+      "link": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/",
+      "embedType": "none"
+    },
     {
       "id": "perowskit-co-sam-tfppo-2698-ipvf-staff-2026-11-30",
       "category": "perowskit",
