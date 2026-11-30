@@ -2,10 +2,36 @@
 // Diese Datei wird bei jeder Aktualisierung automatisch um neue Funde, Zusammenfassungen und Videos erweitert.
 
 window.INTEL_HUB_DATA = {
-  "lastUpdated": "2026-11-29T00:51:56.924879",
+  "lastUpdated": "2026-11-30T09:54:46.097178",
   "version": "1.1.0",
   "hubName": "Personal Intel & Apologetics Hub",
   "articles": [
+    {
+      "id": "apologetik-lydia-mcgrew-ehrman-deduction-2026-11-29",
+      "category": "apologetik",
+      "archived": false,
+      "title": "Lydia McGrew zerlegt Bart Ehrmans deduktiven Fehlschluss; Pause bei den übrigen Kanälen",
+      "source": "YouTube (@LydiaMcGrewChannel)",
+      "author": "Dr. Lydia McGrew",
+      "date": "29. Nov 2026",
+      "badge": "1 neues Video (29. Nov.)",
+      "badgeColor": "purple",
+      "readTime": "3 Min. Lesezeit",
+      "summary": "Am 29. November 2026 veröffentlichte Dr. Lydia McGrew ein 32-minütiges Video zur Erkenntnistheorie hinter historischen Evangelien-Argumenten („Bart Ehrman's Bad Epistemology: Deduction and the reliability of the Gospels and Acts“). Alle übrigen beobachteten Kanäle (Mike Winger, Wes Huff, InspiringPhilosophy & Than, Testify, Melissa Dougherty, Gavin Ortlund sowie Bethel McGrew) luden seit dem letzten Update keine neuen Videos hoch.",
+      "citizenTimeline": "Lydia McGrew-Video am 29. Nov. 2026 (18:00 MEZ) veröffentlicht; sonst keine neuen Uploads im beobachteten Apologeten-Kreis",
+      "content": "<h4 class=\"font-bold text-white text-base mb-2\">1. Lydia McGrew (@LydiaMcGrewChannel) – 29. Nov. 2026</h4>\n<div class=\"space-y-2 text-xs mb-3\">\n<div class=\"p-2.5 rounded bg-surface-850 border border-slate-800\"><strong class=\"text-purple-400\">„Bart Ehrman's Bad Epistemology: Deduction and the reliability of the Gospels and Acts“ (32:21 Min.):</strong> Lydia McGrew analysiert den verbreiteten skeptischen Einwand (u. a. bei Bart Ehrman), belegbare historische Treffer in den Evangelien und der Apostelgeschichte würden deren Berichte noch nicht <em>zwingend</em> („necessarily“) beweisen (<a href=\"https://www.youtube.com/watch?v=jgObN_ZXqnU\" target=\"_blank\" class=\"text-purple-300 underline\">Video ansehen</a>). Sie legt dar, dass Ehrman für positive Zuverlässigkeitsargumente faktisch deduktive Maßstäbe verlangt, während er eigenen schwachen nicht-deduktiven Gegenargumenten freie Bahn lässt und deren Beweiskraft stark überzieht.</div>\n</div>\n<h4 class=\"font-bold text-white text-base mb-2\">2. Status der übrigen beobachteten Kanäle (29.–30. Nov. 2026)</h4>\n<p class=\"text-slate-300 text-xs leading-relaxed\">Auf den YouTube-Kanälen von <strong>Mike Winger</strong>, <strong>Wes Huff</strong>, <strong>InspiringPhilosophy (Michael Jones &amp; Than)</strong>, <strong>Testify (Erik Manning)</strong>, <strong>Melissa Dougherty</strong>, <strong>Gavin Ortlund (Truth Unites)</strong> sowie <strong>Bethel McGrew</strong> (inkl. Substack <em>Further Up</em>) gab es seit dem letzten Update (29. Nov., 00:52 Uhr) keine neuen Uploads.</p>",
+      "tags": [
+        "#LydiaMcGrew",
+        "#BartEhrman",
+        "#Evangelien",
+        "#Apostelgeschichte",
+        "#Erkenntnistheorie",
+        "#Apologetik",
+        "#YouTube"
+      ],
+      "link": "https://www.youtube.com/watch?v=jgObN_ZXqnU",
+      "embedType": "none"
+    },
     {
       "id": "israel-idf-iran-alert-centcom-starlink-unity-2026-11-28",
       "category": "israel",
